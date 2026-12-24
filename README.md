@@ -15,8 +15,8 @@ I build games and interactive tools with Godot, TypeScript and Java.
    Ритм-игра на две клавиши с автоматической генерацией битмапа из трека.  
    `Godot · GDScript · audio analysis`
 
-3. **[ОНА](https://github.com/ivanchik22827/Hakakotch2)** — a three-chapter narrative 3D adventure about memory and Belarusian history, built for a 2026 hackathon.  
-   Трёхглавная сюжетная 3D-адвенчура о памяти и белорусской истории, созданная для хакатона 2026 года.  
+3. **[ОНА](https://github.com/ivanchik22827/Hakakotch2)** — a three-chapter narrative 3D adventure about memory and Belarusian history; **1st place** at the 2026 BGUIR hackathon.  
+   Трёхглавная сюжетная 3D-адвенчура о памяти и белорусской истории; **1-е место** на хакатоне БГУИР (2026).  
    `Godot · GDScript · 3D · narrative design`
 
 4. **[A Thought of You](https://github.com/woneshot/a-thought-of-you)** — a third-person psychological survival-horror game with exploration, quests and enemies.  
